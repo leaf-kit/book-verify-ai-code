@@ -1,0 +1,3 @@
+price of a missing sku None NoneType but the return type says int
+payment failure        ValueError the payment failed: no card details
+what the test checked  one thing, that it is not None

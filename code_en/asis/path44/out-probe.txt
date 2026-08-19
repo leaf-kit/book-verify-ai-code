@@ -1,0 +1,6 @@
+first call   True
+second call  False
+redeem log   1 entries, notifications 1
+
+twice at once redeem log 2 entries, notifications 2
+coupon state  {'used': True} a single-use coupon went out twice

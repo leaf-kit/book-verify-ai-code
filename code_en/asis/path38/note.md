@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none
+- Picked because None, zero, and empty all meet in one place here

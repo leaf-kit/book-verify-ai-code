@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none
+- Short functions were picked on purpose. At this size the tells show clearly

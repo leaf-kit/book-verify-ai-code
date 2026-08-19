@@ -1,0 +1,6 @@
+29,000 won   checkout 3,000   page 3,000
+35,000 won   checkout 0   page 3,000   <-- page and checkout disagree
+50,000 won   checkout 0   page 0
+
+what the page says at 35,000: add 15,000 won more for free shipping
+what checkout actually does : 0 won

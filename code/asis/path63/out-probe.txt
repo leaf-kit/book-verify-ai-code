@@ -1,0 +1,11 @@
+모듈 수       17 개
+본문 줄 수    371 줄
+테스트 파일   22 개
+테스트 줄 수  558 줄
+
+가장 큰 모듈 다섯
+  search.py             39줄
+  refund.py             27줄
+  checkout.py           27줄
+  pricing.py            26줄
+  coupon.py             26줄

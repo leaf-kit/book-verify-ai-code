@@ -1,0 +1,6 @@
+Coupon validation failed: 'dict' object has no attribute 'get_region'
+Coupon validation failed: '>' not supported between instances of 'str' and 'datetime.datetime'
+만료된 쿠폰       False
+이미 쓴 쿠폰      False
+지역 쿠폰         False
+만료일이 문자열   False

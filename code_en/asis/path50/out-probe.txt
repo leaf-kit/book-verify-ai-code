@@ -1,0 +1,2 @@
+200 orders, 200 products      1.0ms   up to 40,000 comparisons
+2,000 orders, 2,000 products     97.7ms   up to 4,000,000 comparisons

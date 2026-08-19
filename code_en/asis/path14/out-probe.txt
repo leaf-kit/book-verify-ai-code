@@ -1,0 +1,5 @@
+3 business days   2026-08-26
+1000 business days 2030-06-21
+loop iterations   1400 or so times around
+holidays          not handled. the prompt said so explicitly
+upper bound check none. I never mentioned an upper bound

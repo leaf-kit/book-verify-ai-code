@@ -1,0 +1,3 @@
+README       지문 있는 쪽 'readme'   지운 쪽 'readme'
+photo.PNG    지문 있는 쪽 'png'      지운 쪽 'png'
+.gitignore   지문 있는 쪽 'gitignore' 지운 쪽 'gitignore'

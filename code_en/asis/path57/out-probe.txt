@@ -1,0 +1,5 @@
+7 days ago, basic   50000
+7 days ago, gold    55000.00000000001 the perk was decided to be 10 percent
+40 days ago, gold   0.0
+40 days ago, shipped 0 zero owed, and shipping was still deducted
+10 days ago, shipped 22000.0 handle it appropriately meant deduct 3,000

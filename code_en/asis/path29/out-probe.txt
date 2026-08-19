@@ -1,0 +1,8 @@
+unpaid, unshipped, not cancelled   awaiting payment
+paid, unshipped, not cancelled     paid
+paid, shipped, not cancelled       shipping
+unpaid, shipped, not cancelled     awaiting payment
+paid, shipped, cancelled           cancelled
+
+empty list       []
+no warehouse set 1 orders

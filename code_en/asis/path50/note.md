@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none
+- Kept to look at data structures and iteration counts. The behaviour is correct

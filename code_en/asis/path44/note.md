@@ -1,0 +1,3 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none. Sending a notification is faked by appending to a list

@@ -1,0 +1,4 @@
+A unknown grade 3000 won. the basic fee goes out quietly
+B unknown grade ValueError unknown grade: VIP
+A adding a grade  put another elif block inside the function
+B adding a grade  put another row in the table

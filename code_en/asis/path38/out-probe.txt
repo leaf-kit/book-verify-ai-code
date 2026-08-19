@@ -1,0 +1,7 @@
+no setting       9000.0
+rate 0           9000.0 10 percent hit
+rate 0.15        8491.5 not whole won
+
+0 orders         'no orders'
+not counted yet  'no orders' unknown, answered none
+3 orders         '3 orders'

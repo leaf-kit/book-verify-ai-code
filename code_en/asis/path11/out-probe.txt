@@ -1,0 +1,8 @@
+negative string A  [500]
+negative string B  [500]
+name with no dot A 'readme'
+name with no dot B ''
+zero seconds A     0m 0s
+zero seconds B     0:00
+size 0, A          ValueError
+size 0, B          ValueError n must be at least 1

@@ -1,0 +1,8 @@
+format and names  pass   0.07s
+self check        pass   0.05s
+tests             pass   2.14s
+Your turn to look
+
+format and names  pass   0.06s
+self check        fail   0.05s
+Stopping here. The later checks do not run.

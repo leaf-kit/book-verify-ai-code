@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 인용 대장
+    url: https://github.com/leaf-kit/book-verify-ai-code/blob/main/SOURCES.md
+    about: 본문에 쓴 명언과 논문의 출처와 표시를 한곳에 모아 뒀습니다. 적기 전에 여기부터 보세요.
+  - name: 지난 판 내려받기
+    url: https://github.com/leaf-kit/book-verify-ai-code/releases
+    about: 신고하기 전에 최신 판에서 이미 고쳐졌는지 확인해 주세요.
+  - name: 바깥 주소
+    url: https://github.com/leaf-kit/book-verify-ai-code/blob/main/LINKS.md
+    about: 책이 본문에 안 적은 공식 문서 주소입니다. 자료를 제안하기 전에 이미 있는지 보세요.
+  - name: 예제 코드
+    url: https://github.com/leaf-kit/book-verify-ai-code/tree/main/code
+    about: 책에 실린 코드 전부입니다. 받아서 pytest 로 돌려 보실 수 있습니다.

@@ -1,0 +1,9 @@
+보통 검색어
+  실행될 질의: SELECT * FROM orders WHERE customer_name LIKE '%김민수%'
+따옴표가 든 검색어
+  실행될 질의: SELECT * FROM orders WHERE customer_name LIKE '%' OR '1'='1%'
+
+파일 이름에 세미콜론이 들어오면
+  echo '...' > /tmp/exports/a.csv; rm -rf /tmp/exports
+
+없는 패키지 확인: None

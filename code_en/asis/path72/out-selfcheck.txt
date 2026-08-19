@@ -1,0 +1,19 @@
+checking: reviewshop
+  mutable default arg  OK
+  catch-all except     OK
+  long line            OK
+  ready to push
+
+checking: asis/path41
+  mutable default arg  1 found
+      got.py:9 add_item
+  catch-all except     OK
+  long line            OK
+  look at these first: 1
+
+checking: asis/path32
+  mutable default arg  OK
+  catch-all except     1 found
+      got.py:25
+  long line            OK
+  look at these first: 1

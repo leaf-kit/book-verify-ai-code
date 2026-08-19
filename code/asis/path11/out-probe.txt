@@ -1,0 +1,8 @@
+음수 문자열 A  [500]
+음수 문자열 B  [500]
+점 없는 이름 A 'readme'
+점 없는 이름 B ''
+0초 A          0분 0초
+0초 B          0:00
+size 0, A      ValueError
+size 0, B      ValueError n은 1 이상

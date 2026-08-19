@@ -1,0 +1,5 @@
+what we received {'pending': 2, 'shipping': 1, 'delivered': 0, 'cancelled': 1}
+written in a line {'pending': 2, 'shipping': 1, 'cancelled': 1}
+
+as received      43 lines, one class, three methods, two arguments
+rewritten        9 lines, one function, two arguments

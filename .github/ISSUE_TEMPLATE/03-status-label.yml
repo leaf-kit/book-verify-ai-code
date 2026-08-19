@@ -1,0 +1,68 @@
+name: "출처 표시 이의"
+description: "확립 / 통설 / 불확실 표시가 어긋났습니다"
+title: "[표시] "
+labels: ["표시"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 책은 바깥에서 가져온 사실에 셋 중 하나를 붙입니다.
+
+        - **확립** 1차 출처로 확인했다. 사고 조사 보고서, 공식 사후 분석, 언어 명세, PEP, 논문
+        - **통설** 널리 알려졌지만 세부가 갈린다
+        - **불확실** 근거가 약해 소개만 한다
+
+        표시가 어긋났다고 보시면 여기에 적어 주세요.
+        특히 **통설로 적었는데 1차 출처가 있는 것**이 반갑습니다. 그건 확립으로 올릴 수 있으니까요.
+
+        지금 붙어 있는 표시는 [인용 대장](https://github.com/leaf-kit/book-verify-ai-code/blob/main/SOURCES.md)에 전부 있습니다.
+
+  - type: input
+    id: item
+    attributes:
+      label: 어느 문장, 어느 사실인가요
+      placeholder: "Null 참조를 넣은 건 제 십억 달러짜리 실수였습니다"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 어느 장인가요
+      placeholder: "10장 먼저 말한 사람"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: current
+    attributes:
+      label: 지금 붙어 있는 표시
+      options: ["확립", "통설", "불확실"]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: proposed
+    attributes:
+      label: 붙어야 한다고 보시는 표시
+      options: ["확립", "통설", "불확실"]
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 왜 그렇게 보시나요
+      description: |
+        확립으로 올리자는 제안이면 **원문과 게재처와 연도**가 필요합니다.
+        통설로 내리자는 제안이면 **판본이 갈린다는 증거**를 적어 주세요.
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 1차 출처
+      placeholder: "https://www.cs.utexas.edu/~EWD/"
+    validations:
+      required: true

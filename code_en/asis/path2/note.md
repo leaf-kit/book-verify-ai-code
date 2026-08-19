@@ -1,0 +1,4 @@
+- Received: 18 August 2026
+- How: one run of the prompt above through a terminal coding agent
+- Attempts: 1
+- Edits: none. Even the line breaks are as received

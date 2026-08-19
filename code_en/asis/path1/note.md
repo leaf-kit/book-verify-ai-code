@@ -1,0 +1,5 @@
+- Received: 18 August 2026
+- How: one run of the prompt above through a terminal coding agent
+- Attempts: 1
+- Edits: none
+- Alongside: human.py was written by a person in five minutes from the same request

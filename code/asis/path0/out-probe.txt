@@ -1,0 +1,5 @@
+30일 지남, 회원                 3000.0
+미래에 산 주문                   50000.0
+3만 3천원, 절반                 16666.5
+Error calculating refund: unsupported operand type(s) for -: 'datetime.datetime' and 'str'
+날짜가 문자열                    0.0

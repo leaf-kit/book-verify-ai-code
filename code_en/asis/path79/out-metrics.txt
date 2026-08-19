@@ -1,0 +1,3 @@
+changes 8
+average roundtrips  2.0
+reverted share      29%

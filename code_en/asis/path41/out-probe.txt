@@ -1,0 +1,5 @@
+first customer  ['tshirt']
+second customer ['tshirt', 'socks'] someone else's item is in there
+
+this user's settings {'email': True, 'sms': True}
+the defaults         {'email': True, 'sms': True} the default changed

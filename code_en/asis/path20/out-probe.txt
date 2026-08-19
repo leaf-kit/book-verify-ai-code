@@ -1,0 +1,4 @@
+A first-time user  None
+A spending zero    0
+B first-time user  ValueError not enough points: balance 0, spend 100
+B spending zero    ValueError points spent must be at least 1

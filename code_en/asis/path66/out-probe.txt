@@ -1,0 +1,5 @@
+right version    passed 3/3
+wrong version    passed 3/3
+
+the value the wrong version actually gets wrong:
+  30,000 won  right 0   wrong 3000

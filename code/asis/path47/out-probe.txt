@@ -1,0 +1,5 @@
+받은 코드 결과  {'pending': 2, 'shipping': 1, 'delivered': 0, 'cancelled': 1}
+한 줄로 쓰면    {'pending': 2, 'shipping': 1, 'cancelled': 1}
+
+받은 코드       43줄, 클래스 하나, 메서드 셋, 인자 둘
+다시 쓴 코드    9줄, 함수 하나, 인자 둘

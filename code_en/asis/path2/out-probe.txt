@@ -1,0 +1,6 @@
+Coupon validation failed: 'dict' object has no attribute 'get_region'
+Coupon validation failed: '>' not supported between instances of 'str' and 'datetime.datetime'
+expired coupon    False
+already used      False
+region coupon     False
+expiry is a string False

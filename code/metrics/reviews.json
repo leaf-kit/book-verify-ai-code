@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c101",
+    "pushes": 3,
+    "merged": true,
+    "reverted": false
+  },
+  {
+    "id": "c102",
+    "pushes": 1,
+    "merged": true,
+    "reverted": false
+  },
+  {
+    "id": "c103",
+    "pushes": 5,
+    "merged": true,
+    "reverted": true
+  },
+  {
+    "id": "c104",
+    "pushes": 2,
+    "merged": true,
+    "reverted": false
+  },
+  {
+    "id": "c105",
+    "pushes": 4,
+    "merged": false,
+    "reverted": false
+  },
+  {
+    "id": "c106",
+    "pushes": 1,
+    "merged": true,
+    "reverted": false
+  },
+  {
+    "id": "c107",
+    "pushes": 6,
+    "merged": true,
+    "reverted": true
+  },
+  {
+    "id": "c108",
+    "pushes": 2,
+    "merged": true,
+    "reverted": false
+  }
+]

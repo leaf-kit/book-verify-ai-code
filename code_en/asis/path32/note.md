@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none
+- The store is faked with a dict so that a partial failure is visible

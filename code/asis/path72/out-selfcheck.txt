@@ -1,0 +1,19 @@
+검사 대상: reviewshop
+  가변 기본 인자         OK
+  통째로 잡는 예외        OK
+  긴 줄              OK
+  올려도 되는 상태
+
+검사 대상: asis/path41
+  가변 기본 인자         1건
+      got.py:9 add_item
+  통째로 잡는 예외        OK
+  긴 줄              OK
+  먼저 볼 것 1건
+
+검사 대상: asis/path32
+  가변 기본 인자         OK
+  통째로 잡는 예외        1건
+      got.py:25
+  긴 줄              OK
+  먼저 볼 것 1건

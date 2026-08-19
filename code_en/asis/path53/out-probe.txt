@@ -1,0 +1,9 @@
+an ordinary keyword
+  query that would run: SELECT * FROM orders WHERE customer_name LIKE '%Kim Minsu%'
+a keyword carrying a quote
+  query that would run: SELECT * FROM orders WHERE customer_name LIKE '%' OR '1'='1%'
+
+when a filename carries a semicolon
+  echo '...' > /tmp/exports/a.csv; rm -rf /tmp/exports
+
+missing package check: None

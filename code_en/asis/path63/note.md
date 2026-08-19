@@ -1,0 +1,3 @@
+- Measured on: 19 August 2026
+- What was measured: how far the repository this book follows has grown
+- Edits: none. Only the counting script was written

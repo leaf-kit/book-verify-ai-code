@@ -1,0 +1,4 @@
+unknown item, received None
+unknown item, human    KeyError
+remove 0, received     {'apple': 3} {'apple': 3}
+remove -5, received    {'apple': 8} {'apple': 8}

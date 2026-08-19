@@ -1,0 +1,3 @@
+- Received: 19 August 2026
+- What was measured: the same feature requested twice, once from a vague spec and once from a tight one
+- Edits: none. spec-vague.md copies the document format the team actually used

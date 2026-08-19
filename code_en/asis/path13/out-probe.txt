@@ -1,0 +1,3 @@
+README       with tells 'readme'   erased 'readme'
+photo.PNG    with tells 'png'      erased 'png'
+.gitignore   with tells 'gitignore' erased 'gitignore'

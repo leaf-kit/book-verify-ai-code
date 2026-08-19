@@ -1,0 +1,9 @@
+finding 2, coupon rate 1.5
+  result -10000 negative, so this one holds
+finding 3, an item with no price key
+  KeyError 'price' blowing up is right. it just must not pass quietly
+
+finding 1, the type when coupon_rate is 0
+   int it is int. the finding was wrong
+what it missed, a member at exactly 30,000
+   30000 no discount applied

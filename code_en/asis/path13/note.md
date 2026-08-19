@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1
+- Edits: none
+- This output exists to show what is left once the tells are gone

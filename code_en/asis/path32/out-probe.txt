@@ -1,0 +1,6 @@
+return value   None
+stock left     {'tshirt': 3}   two are already gone
+orders stored  {'A1': {'id': 'A1', 'item': 'tshirt', 'count': 2}}   an unpaid order is sitting there
+
+out of stock    None
+no card         None   the two are the same value

@@ -1,0 +1,28 @@
+AI가 쓴 코드를 검증하는 법 / How to Verify AI-Written Code
+지은이 리프 메타 (leaf meta)
+
+== 책 (PDF, 마크다운 요약) ==
+
+무료로 배포할 수 있습니다. 복사, 재배포, 인쇄, 수업과 사내 교육 자료로
+쓰는 것을 허용합니다.
+
+조건은 하나입니다. 출처를 밝혀 주세요. 저자명(리프 메타 / leaf meta)과
+책 제목을 함께 적으면 됩니다.
+
+고쳐서 배포하실 경우 고친 것임을 밝혀 원문과 헷갈리지 않게 해 주세요.
+
+The book may be redistributed for free. Copying, redistribution, printing,
+and use as class or internal training material are all permitted.
+
+One condition: credit. Name the author (leaf meta) and the book title.
+
+If you redistribute a modified version, say that it is modified so it is not
+confused with the original.
+
+== 예제 코드 (code/, code_en/) ==
+
+더 느슨합니다. 조건 없이 가져다 쓰세요. 회사 저장소에 그대로 복사하셔도
+되고, 고쳐 쓰셔도 되고, 출처를 안 밝히셔도 됩니다.
+
+Looser. Take it with no conditions. Copy it into your company repository,
+change it, ship it, and you do not have to credit anything.

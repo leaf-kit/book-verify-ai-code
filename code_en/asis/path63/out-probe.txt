@@ -1,0 +1,11 @@
+modules       19
+source lines  408
+test files    27
+test lines    694
+
+the five largest modules
+  search.py             39 lines
+  refund.py             27 lines
+  checkout.py           27 lines
+  pricing.py            26 lines
+  coupon.py             26 lines

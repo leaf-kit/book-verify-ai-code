@@ -1,0 +1,8 @@
+page 1, size 3  [1, 2, 3]
+page 3, size 3  [7]
+page 4, size 3  [] empty. no such page, and no complaint
+page 0, size 3  [] it counts from the back
+page -1, size 3 [2, 3, 4]
+
+limit 5, exactly 5 chars 'abcde'
+limit 5, 6 chars         'abcde...' came out 8 chars

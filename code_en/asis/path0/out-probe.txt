@@ -1,0 +1,5 @@
+past 30 days, member       3000.0
+bought in the future       50000.0
+33,333 won, halved         16666.5
+Error calculating refund: unsupported operand type(s) for -: 'datetime.datetime' and 'str'
+date is a string           0.0

@@ -1,0 +1,4 @@
+- Received: 19 August 2026
+- Attempts: 1 each
+- Edits: none
+- Read one file at a time and both are right. Only side by side does the gap show

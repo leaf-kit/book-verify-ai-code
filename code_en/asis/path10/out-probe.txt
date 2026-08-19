@@ -1,0 +1,4 @@
+no coupon           23000
+30,000 coupon       3000
+60,000 order        60000
+60,000 plus coupon  0

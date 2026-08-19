@@ -1,0 +1,6 @@
+what the test checked True this value came from the mock
+code that really ran  none
+
+feed the mock any arguments at all and
+  result True
+  the call is recorded too. the real function never ran a line.

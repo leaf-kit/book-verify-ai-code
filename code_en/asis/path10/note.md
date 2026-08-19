@@ -1,0 +1,3 @@
+- Received: 18 August 2026
+- How it was made: kept exactly as it stood after a person hastily edited two lines
+- Edits: which two lines a person changed is revealed in the book

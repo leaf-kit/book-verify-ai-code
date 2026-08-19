@@ -1,0 +1,3 @@
+- Received: 19 August 2026
+- What was measured: whether even a carefully prompted good output still leaves something
+- Edits: none. path15/got_b.py was called as it stands and measured

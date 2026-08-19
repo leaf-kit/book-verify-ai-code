@@ -1,0 +1,5 @@
+A returns  2026-08-26 23:40:00
+B returns  2026-08-26
+A negative 2026-08-21
+B negative ValueError business days cannot be negative
+A no args  datetime today walks in

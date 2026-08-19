@@ -1,0 +1,3 @@
+- Received: 19 August 2026
+- What was measured: the same feature written two ways, and how many places a policy change touches
+- Edits: none

@@ -1,0 +1,68 @@
+name: "판정에 대한 반론"
+description: "이 책의 판정이나 되돌려보내는 문장에 동의하지 않습니다"
+title: "[반론] "
+labels: ["반론"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 책은 자리마다 통과 조건과 되돌려보낼 조건을 못 박습니다.
+        못 박았다는 건 틀릴 수 있다는 뜻이기도 합니다.
+
+        장마다 끝에 「이 검문이 헐거운 지점」을 두고 저자가 확신하지 못하는 것을 적어 뒀습니다.
+        거기 이미 적힌 것이면 그렇다고 말씀해 주시면 됩니다. 안 적힌 것이면 더 반갑습니다.
+
+  - type: input
+    id: location
+    attributes:
+      label: 어느 자리인가요
+      placeholder: "12.2 재시도해도 같은가"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 무엇에 대한 반론인가요
+      options:
+        - "판정 기준이 틀렸다"
+        - "되돌려보낼 일이 아닌데 되돌려보내라고 한다"
+        - "통과시키면 안 되는데 통과시키라고 한다"
+        - "동작은 맞는데 30초 안에 못 한다"
+        - "특정 상황에서만 맞는데 항상 맞는 것처럼 적혀 있다"
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim
+    attributes:
+      label: 책에 뭐라고 적혀 있나요
+      description: "판정 상자나 그 문장을 그대로 옮겨 주세요"
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: counter
+    attributes:
+      label: 어떻게 보시나요
+      description: |
+        반례가 제일 셉니다. 이 판정을 그대로 따랐다가 무엇이 잘못됐는지,
+        또는 이 판정이 못 잡는 코드가 어떻게 생겼는지 적어 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: code
+    attributes:
+      label: 코드로 보이실 수 있나요
+      description: "돌아가는 조각이면 가장 좋습니다. 파이썬 3.12 기준입니다"
+      render: python
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: 확인
+      options:
+        - label: "제 반론이 특정 환경이나 특정 팀에서만 성립할 수 있다는 걸 압니다"
+          required: false

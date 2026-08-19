@@ -1,0 +1,9 @@
+[project]
+name = "reviewshop"
+version = "0.1.0"
+description = "The codebase this book returns to sixty times. A small refund service."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

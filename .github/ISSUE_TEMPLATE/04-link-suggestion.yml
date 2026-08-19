@@ -1,0 +1,86 @@
+name: "자료 제안"
+description: "바깥 주소(LINKS.md)에 넣을 만한 자료가 있습니다"
+title: "[자료] "
+labels: ["자료"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [바깥 주소](https://github.com/leaf-kit/book-verify-ai-code/blob/main/LINKS.md)는
+        책 본문에 주소를 안 적는 대신 만든 페이지입니다. 표 한 줄이 곧 한 항목이라,
+        아래 칸이 그 표의 칸과 그대로 맞습니다.
+
+        받는 기준은 둘입니다.
+
+        1. **1차 출처일 것.** 언어 명세, PEP, 공식 문서, RFC, 논문, 공식 저장소.
+           블로그 요약글, 미디엄, 유튜브는 받지 않습니다.
+        2. **없어지지 않을 주소일 것.** 오늘 있고 내년에 없는 주소는 안 적느니만 못합니다.
+
+        죽은 주소 신고도 여기로 주세요. 주소만 적고 나머지는 비워 두시면 됩니다.
+
+  - type: input
+    id: name
+    attributes:
+      label: 자료 이름
+      description: "표에 그대로 들어갈 이름입니다"
+      placeholder: "PEP 703, Making the Global Interpreter Lock Optional"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: 주소
+      placeholder: "https://peps.python.org/pep-0703/"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: group
+    attributes:
+      label: 어느 묶음에 넣을까요
+      options:
+        - "파이썬"
+        - "검사 도구"
+        - "원전"
+        - "어디에도 안 맞음. 새 묶음이 필요합니다"
+        - "죽은 주소 신고입니다"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇인지 한 줄
+      description: |
+        표의 "무엇" 칸에 들어갑니다. 소개 문구 말고 "이걸 열면 무엇을 알게 되는가"로 적어 주세요.
+      placeholder: "GIL 을 선택 사항으로 만드는 제안. 동시성 자리를 볼 때 배경이 됩니다"
+    validations:
+      required: true
+
+  - type: input
+    id: chapter
+    attributes:
+      label: 관련 장
+      description: "그 자료가 도움이 되는 장을 적어 주세요. 책 범위 밖이면 없음으로 적으시면 됩니다"
+      placeholder: "12장 또는 없음"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 여기 있어야 하나요
+      description: |
+        이 칸이 제일 중요합니다. 유명하다는 것만으로는 안 넣습니다.
+        "책의 어느 대목에서 막혔는데 이게 뚫어 주더라" 같은 이야기가 제일 셉니다.
+
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: 확인
+      options:
+        - label: "1차 출처입니다. 블로그 요약글이나 2차 출처가 아닙니다"
+          required: false
+        - label: "LINKS.md 에서 찾아봤고 거기 없습니다"
+          required: false
