@@ -89,6 +89,6 @@ python3 -m pytest tests -q
 
 ---
 
-이전 [3장 지문을 찾는 연습](../ch03/README.md) | [전체 목차](../../README.md) | 다음 [5장 리뷰하는 법](../ch05/README.md)
+이전 [3장 버릇을 찾는 연습](../ch03/README.md) | [전체 목차](../../README.md) | 다음 [5장 리뷰하는 법](../ch05/README.md)
 
 이 장에서 틀린 곳을 찾으셨다면 [사실 오류로](https://github.com/leaf-kit/book-verify-ai-code/issues/new?template=01-fact-error.yml), 출처 표시가 어긋났다면 [표시 이의로](https://github.com/leaf-kit/book-verify-ai-code/issues/new?template=03-status-label.yml) 적어 주세요.

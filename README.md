@@ -9,7 +9,7 @@
 AI가 만든 파이썬 코드를 배포 전에 잡아내는 61가지 검증 동작
 
 
-![PDF](https://img.shields.io/badge/PDF-349p-1f6f5c) ![검증 동작](https://img.shields.io/badge/%EA%B2%80%EC%A6%9D%20%EB%8F%99%EC%9E%91-61-2f6f9f) ![Python](https://img.shields.io/badge/Python-3.12-3776ab) ![예제](https://img.shields.io/badge/%EC%98%88%EC%A0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%2093%EA%B0%9C%20%ED%86%B5%EA%B3%BC-4c9a2a) ![쓰는 조건](https://img.shields.io/badge/%EC%93%B0%EB%8A%94%20%EC%A1%B0%EA%B1%B4-%EC%B6%9C%EC%B2%98%20%ED%91%9C%EA%B8%B0%EB%A7%8C-888888)
+![PDF](https://img.shields.io/badge/PDF-357p-1f6f5c) ![검증 동작](https://img.shields.io/badge/%EA%B2%80%EC%A6%9D%20%EB%8F%99%EC%9E%91-61-2f6f9f) ![Python](https://img.shields.io/badge/Python-3.12-3776ab) ![예제](https://img.shields.io/badge/%EC%98%88%EC%A0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%2093%EA%B0%9C%20%ED%86%B5%EA%B3%BC-4c9a2a) ![쓰는 조건](https://img.shields.io/badge/%EC%93%B0%EB%8A%94%20%EC%A1%B0%EA%B1%B4-%EC%B6%9C%EC%B2%98%20%ED%91%9C%EA%B8%B0%EB%A7%8C-888888)
 
 **[한국어판 PDF 받기](https://github.com/leaf-kit/book-verify-ai-code/releases/latest)** &nbsp;&middot;&nbsp; [English](README.en.md) &nbsp;&middot;&nbsp; [장별 요약](#장별-요약) &nbsp;&middot;&nbsp; [예제 코드](code/)
 
@@ -45,9 +45,9 @@ PDF는 [릴리즈](https://github.com/leaf-kit/book-verify-ai-code/releases)에 
 
 **1단계 알아보기**
 
-- [1장. AI가 쓴 코드의 지문](content/ch01/README.md) - 자리 5개
+- [1장. AI가 쓴 코드의 버릇](content/ch01/README.md) - 자리 5개
 - [2장. 사람이 쓰는 코드, AI가 쓰는 코드](content/ch02/README.md) - 자리 5개
-- [3장. 지문을 찾는 연습](content/ch03/README.md) - 자리 5개
+- [3장. 버릇을 찾는 연습](content/ch03/README.md) - 자리 5개
 
 **2단계 가려내기**
 
@@ -57,7 +57,7 @@ PDF는 [릴리즈](https://github.com/leaf-kit/book-verify-ai-code/releases)에 
 
 **3단계 경로**
 
-- [7장. 갈래를 센다](content/ch07/README.md) - 자리 3개
+- [7장. 분기를 센다](content/ch07/README.md) - 자리 3개
 - [8장. 예외와 조기 반환](content/ch08/README.md) - 자리 3개
 
 **4단계 값의 끝**
@@ -111,7 +111,7 @@ python3 -m pytest tests -q
 
 | 판 | 쪽 | 파일 |
 |---|---|---|
-| 한국어 | 349쪽 | [`verify-ai-code-ko`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
+| 한국어 | 357쪽 | [`verify-ai-code-ko`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
 | English | 377쪽 | [`verify-ai-code-en`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
 
 파일 이름 뒤에 붙는 판 번호는 만든 날짜입니다. `verify-ai-code-ko-v2026.08.20.pdf` 처럼요.

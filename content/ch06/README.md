@@ -21,7 +21,7 @@
 - 테스트를 먼저 받으면 판단할 대상이 코드에서 값으로 바뀐다
 - 고칠 자리가 셋을 넘으면 코드가 아니라 문장을 고친다
 
-**다음 장에서 뒤집히는 것: 잘 시켜서 받은 코드에도 안 밟은 갈래는 남아 있어요.**
+**다음 장에서 뒤집히는 것: 잘 시켜서 받은 코드에도 안 밟은 분기는 남아 있어요.**
 
 ## 이 장에서 푸는 말
 
@@ -85,6 +85,6 @@ python3 -m pytest tests -q
 
 ---
 
-이전 [5장 리뷰하는 법](../ch05/README.md) | [전체 목차](../../README.md) | 다음 [7장 갈래를 센다](../ch07/README.md)
+이전 [5장 리뷰하는 법](../ch05/README.md) | [전체 목차](../../README.md) | 다음 [7장 분기를 센다](../ch07/README.md)
 
 이 장에서 틀린 곳을 찾으셨다면 [사실 오류로](https://github.com/leaf-kit/book-verify-ai-code/issues/new?template=01-fact-error.yml), 출처 표시가 어긋났다면 [표시 이의로](https://github.com/leaf-kit/book-verify-ai-code/issues/new?template=03-status-label.yml) 적어 주세요.

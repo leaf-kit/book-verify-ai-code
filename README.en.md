@@ -112,7 +112,7 @@ the same reply with comments marking the defect (`marked.py`), and the fix (`fix
 | Edition | Pages | File |
 |---|---|---|
 | English | 377 | [`verify-ai-code-en`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
-| 한국어 | 349 | [`verify-ai-code-ko`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
+| 한국어 | 357 | [`verify-ai-code-ko`](https://github.com/leaf-kit/book-verify-ai-code/releases/latest) |
 
 The version suffix is the build date, as in `verify-ai-code-en-v2026.08.20.pdf`.
 
